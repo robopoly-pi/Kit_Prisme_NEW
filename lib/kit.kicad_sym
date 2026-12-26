@@ -1,0 +1,1822 @@
+(kicad_symbol_lib (version 20241209) (generator "kicad_symbol_editor")
+(symbol "USB-C"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "USB-C"
+		(at 0 -22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "USB-C_0_1"
+		(rectangle
+			(start -7.62 20.32)
+			(end 7.62 -20.32)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "USB-C_1_1"
+		(pin passive line
+			(at 10.16 17.78 180)
+			(length 2.54)
+			(name "VBUS")
+			(number "A4"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 17.78 180)
+			(length 2.54)
+			(name "VBUS")
+			(number "B9"))
+		(pin passive line
+			(at 10.16 15.24 180)
+			(length 2.54)
+			(name "VBUS ")
+			(number "A9"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 15.24 180)
+			(length 2.54)
+			(name "VBUS ")
+			(number "B4"))
+		(pin passive line
+			(at 10.16 10.16 180)
+			(length 2.54)
+			(name "CC1")
+			(number "A5"))
+		(pin passive line
+			(at 10.16 7.62 180)
+			(length 2.54)
+			(name "CC2")
+			(number "B5"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "GND")
+			(number "A1"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "GND")
+			(number "B12"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "GND ")
+			(number "A12"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "GND ")
+			(number "B1"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "SHIELD")
+			(number "SH"))
+		(pin passive line
+			(at 10.16 -5.08 180)
+			(length 2.54)
+			(name "D+")
+			(number "A6"))
+		(pin passive line
+			(at 10.16 -7.62 180)
+			(length 2.54)
+			(name "D+ ")
+			(number "B6"))
+		(pin passive line
+			(at 10.16 -10.16 180)
+			(length 2.54)
+			(name "D-")
+			(number "A7"))
+		(pin passive line
+			(at 10.16 -12.7 180)
+			(length 2.54)
+			(name "D- ")
+			(number "B7"))
+		(pin passive line
+			(at 10.16 -15.24 180)
+			(length 2.54)
+			(name "SBU1")
+			(number "A8"))
+		(pin passive line
+			(at 10.16 -17.78 180)
+			(length 2.54)
+			(name "SBU2")
+			(number "B8"))))
+(symbol "CN3801"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 12.7 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "CN3801"
+		(at 0 -12.7 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "CN3801_0_1"
+		(rectangle
+			(start -7.62 10.16)
+			(end 7.62 -10.16)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "CN3801_1_1"
+		(pin passive line
+			(at -10.16 7.62 0)
+			(length 2.54)
+			(name "VCC")
+			(number "9"))
+		(pin passive line
+			(at -10.16 5.08 0)
+			(length 2.54)
+			(name "VG")
+			(number "1"))
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "MPPT")
+			(number "6"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "COM")
+			(number "5"))
+		(pin passive line
+			(at -10.16 -7.62 0)
+			(length 2.54)
+			(name "GND")
+			(number "2"))
+		(pin passive line
+			(at 10.16 7.62 180)
+			(length 2.54)
+			(name "DRV")
+			(number "10"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "CSP")
+			(number "8"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "BAT")
+			(number "7"))
+		(pin passive line
+			(at 10.16 -5.08 180)
+			(length 2.54)
+			(name "CHRG")
+			(number "3"))
+		(pin passive line
+			(at 10.16 -7.62 180)
+			(length 2.54)
+			(name "DONE")
+			(number "4"))))
+(symbol "PFET_SO8"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "PFET_SO8"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "PFET_SO8_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "PFET_SO8_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "G")
+			(number "4"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "1"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "2"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "3"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "5"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "6"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "7"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "8"))))
+(symbol "LMV393"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 12.7 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "LMV393"
+		(at 0 -12.7 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "LMV393_0_1"
+		(rectangle
+			(start -7.62 10.16)
+			(end 7.62 -10.16)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "LMV393_1_1"
+		(pin passive line
+			(at -10.16 7.62 0)
+			(length 2.54)
+			(name "1IN-")
+			(number "2"))
+		(pin passive line
+			(at -10.16 5.08 0)
+			(length 2.54)
+			(name "1IN+")
+			(number "3"))
+		(pin passive line
+			(at -10.16 0 0)
+			(length 2.54)
+			(name "2IN+")
+			(number "5"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "2IN-")
+			(number "6"))
+		(pin passive line
+			(at -10.16 -7.62 0)
+			(length 2.54)
+			(name "GND")
+			(number "4"))
+		(pin passive line
+			(at 10.16 7.62 180)
+			(length 2.54)
+			(name "OUT1")
+			(number "1"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "OUT2")
+			(number "7"))
+		(pin passive line
+			(at 10.16 -7.62 180)
+			(length 2.54)
+			(name "VCC")
+			(number "8"))))
+(symbol "AO3400A"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "AO3400A"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "AO3400A_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "AO3400A_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "G")
+			(number "1"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "2"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "3"))))
+(symbol "PFET_REV"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "PFET_REV"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "PFET_REV_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "PFET_REV_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "D")
+			(number "5"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "D")
+			(number "7"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "G")
+			(number "4"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "S")
+			(number "1"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "S")
+			(number "2"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "S")
+			(number "3"))))
+(symbol "HY2112-AB"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "HY2112-AB"
+		(at 0 -10.16 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "HY2112-AB_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -7.62)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "HY2112-AB_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "VDD")
+			(number "5"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "VSS")
+			(number "6"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "OD")
+			(number "1"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "OC")
+			(number "3"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "CS")
+			(number "2"))
+		(pin passive line
+			(at 10.16 -5.08 180)
+			(length 2.54)
+			(name "NC")
+			(number "4"))))
+(symbol "NFET_DSG"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "NFET_DSG"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "NFET_DSG_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "NFET_DSG_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "G")
+			(number "4"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "1"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "2"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "3"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "5"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "7"))))
+(symbol "NFET_CHG"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "NFET_CHG"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "NFET_CHG_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "NFET_CHG_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "D")
+			(number "5"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "D")
+			(number "7"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "G")
+			(number "4"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "S")
+			(number "1"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "S")
+			(number "2"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "S")
+			(number "3"))))
+(symbol "TPS63802"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 10.16 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "TPS63802"
+		(at 0 -10.16 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "TPS63802_0_1"
+		(rectangle
+			(start -7.62 7.62)
+			(end 7.62 -7.62)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "TPS63802_1_1"
+		(pin passive line
+			(at -10.16 5.08 0)
+			(length 2.54)
+			(name "VIN")
+			(number "10"))
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "EN")
+			(number "1"))
+		(pin passive line
+			(at -10.16 0 0)
+			(length 2.54)
+			(name "MODE")
+			(number "2"))
+		(pin passive line
+			(at -10.16 -5.08 0)
+			(length 2.54)
+			(name "GND")
+			(number "3"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -5.08 0)
+			(length 2.54)
+			(name "GND")
+			(number "8"))
+		(pin passive line
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "L1")
+			(number "9"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "L2")
+			(number "7"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "VOUT")
+			(number "6"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "FB")
+			(number "4"))
+		(pin passive line
+			(at 10.16 -5.08 180)
+			(length 2.54)
+			(name "PG")
+			(number "5"))))
+(symbol "TPS61088"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "TPS61088"
+		(at 0 -20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "TPS61088_0_1"
+		(rectangle
+			(start -7.62 15.24)
+			(end 7.62 -17.78)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "TPS61088_1_1"
+		(pin passive line
+			(at -10.16 12.7 0)
+			(length 2.54)
+			(name "VIN")
+			(number "9"))
+		(pin passive line
+			(at -10.16 10.16 0)
+			(length 2.54)
+			(name "EN")
+			(number "2"))
+		(pin passive line
+			(at -10.16 7.62 0)
+			(length 2.54)
+			(name "FSW")
+			(number "3"))
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "VCC")
+			(number "1"))
+		(pin passive line
+			(at -10.16 0 0)
+			(length 2.54)
+			(name "SS")
+			(number "10"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "ILIM")
+			(number "19"))
+		(pin passive line
+			(at -10.16 -5.08 0)
+			(length 2.54)
+			(name "COMP")
+			(number "18"))
+		(pin passive line
+			(at -10.16 -10.16 0)
+			(length 2.54)
+			(name "GND")
+			(number "20"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -10.16 0)
+			(length 2.54)
+			(name "GND")
+			(number "21"))
+		(pin passive line
+			(at -10.16 -12.7 0)
+			(length 2.54)
+			(name "NC")
+			(number "11"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -12.7 0)
+			(length 2.54)
+			(name "NC")
+			(number "12"))
+		(pin passive line
+			(at -10.16 -15.24 0)
+			(length 2.54)
+			(name "MODE")
+			(number "13"))
+		(pin passive line
+			(at 10.16 12.7 180)
+			(length 2.54)
+			(name "SW")
+			(number "4"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 12.7 180)
+			(length 2.54)
+			(name "SW")
+			(number "5"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 12.7 180)
+			(length 2.54)
+			(name "SW")
+			(number "6"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 12.7 180)
+			(length 2.54)
+			(name "SW")
+			(number "7"))
+		(pin passive line
+			(at 10.16 10.16 180)
+			(length 2.54)
+			(name "BOOT")
+			(number "8"))
+		(pin passive line
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "VOUT")
+			(number "14"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "VOUT")
+			(number "15"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "VOUT")
+			(number "16"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "FB")
+			(number "17"))))
+(symbol "PFET_5V"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "PFET_5V"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "PFET_5V_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "PFET_5V_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "1"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "2"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "S")
+			(number "3"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "G")
+			(number "4"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "5"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "D")
+			(number "7"))))
+(symbol "TLA2528"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "TLA2528"
+		(at 0 -15.24 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "TLA2528_0_1"
+		(rectangle
+			(start -7.62 12.7)
+			(end 7.62 -12.7)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "TLA2528_1_1"
+		(pin passive line
+			(at -10.16 10.16 0)
+			(length 2.54)
+			(name "SCL")
+			(number "13"))
+		(pin passive line
+			(at -10.16 7.62 0)
+			(length 2.54)
+			(name "SDA")
+			(number "14"))
+		(pin passive line
+			(at -10.16 5.08 0)
+			(length 2.54)
+			(name "ADDR")
+			(number "11"))
+		(pin passive line
+			(at -10.16 0 0)
+			(length 2.54)
+			(name "AVDD")
+			(number "7"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "DVDD")
+			(number "10"))
+		(pin passive line
+			(at -10.16 -5.08 0)
+			(length 2.54)
+			(name "DECAP")
+			(number "8"))
+		(pin passive line
+			(at -10.16 -10.16 0)
+			(length 2.54)
+			(name "GND")
+			(number "9"))
+		(pin passive line
+			(hide yes)
+			(at -10.16 -10.16 0)
+			(length 2.54)
+			(name "GND")
+			(number "17"))
+		(pin passive line
+			(at 10.16 10.16 180)
+			(length 2.54)
+			(name "CH0")
+			(number "15"))
+		(pin passive line
+			(at 10.16 7.62 180)
+			(length 2.54)
+			(name "CH1")
+			(number "16"))
+		(pin passive line
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "CH2")
+			(number "1"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "CH3")
+			(number "2"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "CH4")
+			(number "3"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "CH5")
+			(number "4"))
+		(pin passive line
+			(at 10.16 -5.08 180)
+			(length 2.54)
+			(name "CH6")
+			(number "5"))
+		(pin passive line
+			(at 10.16 -7.62 180)
+			(length 2.54)
+			(name "CH7")
+			(number "6"))
+		(pin passive line
+			(at 10.16 -10.16 180)
+			(length 2.54)
+			(name "NC")
+			(number "12"))))
+(symbol "ESP32-S3-WROOM-1"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "ESP32-S3-WROOM-1"
+		(at 0 -43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "ESP32-S3-WROOM-1_0_1"
+		(rectangle
+			(start -17.78 38.1)
+			(end 17.78 -40.64)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "ESP32-S3-WROOM-1_1_1"
+		(pin passive line
+			(at -20.32 35.56 0)
+			(length 2.54)
+			(name "3V3")
+			(number "2"))
+		(pin passive line
+			(at -20.32 33.02 0)
+			(length 2.54)
+			(name "EN")
+			(number "3"))
+		(pin passive line
+			(at -20.32 30.48 0)
+			(length 2.54)
+			(name "IO0 BOOT")
+			(number "27"))
+		(pin passive line
+			(at -20.32 25.4 0)
+			(length 2.54)
+			(name "USB_D-")
+			(number "13"))
+		(pin passive line
+			(at -20.32 22.86 0)
+			(length 2.54)
+			(name "USB_D+")
+			(number "14"))
+		(pin passive line
+			(at -20.32 17.78 0)
+			(length 2.54)
+			(name "IO8 SDA")
+			(number "12"))
+		(pin passive line
+			(at -20.32 15.24 0)
+			(length 2.54)
+			(name "IO9 SCL")
+			(number "17"))
+		(pin passive line
+			(at -20.32 10.16 0)
+			(length 2.54)
+			(name "IO21 LED")
+			(number "23"))
+		(pin passive line
+			(at -20.32 7.62 0)
+			(length 2.54)
+			(name "IO38 STATUS")
+			(number "31"))
+		(pin passive line
+			(at -20.32 2.54 0)
+			(length 2.54)
+			(name "GND")
+			(number "1"))
+		(pin passive line
+			(hide yes)
+			(at -20.32 2.54 0)
+			(length 2.54)
+			(name "GND")
+			(number "40"))
+		(pin passive line
+			(hide yes)
+			(at -20.32 2.54 0)
+			(length 2.54)
+			(name "GND")
+			(number "41"))
+		(pin passive line
+			(at 20.32 35.56 180)
+			(length 2.54)
+			(name "IO10 M1A")
+			(number "18"))
+		(pin passive line
+			(at 20.32 33.02 180)
+			(length 2.54)
+			(name "IO11 M1B")
+			(number "19"))
+		(pin passive line
+			(at 20.32 30.48 180)
+			(length 2.54)
+			(name "IO12 M2A")
+			(number "20"))
+		(pin passive line
+			(at 20.32 27.94 180)
+			(length 2.54)
+			(name "IO13 M2B")
+			(number "21"))
+		(pin passive line
+			(at 20.32 25.4 180)
+			(length 2.54)
+			(name "IO14 ENC1A")
+			(number "22"))
+		(pin passive line
+			(at 20.32 22.86 180)
+			(length 2.54)
+			(name "IO15 ENC1B")
+			(number "8"))
+		(pin passive line
+			(at 20.32 20.32 180)
+			(length 2.54)
+			(name "IO16 ENC2A")
+			(number "9"))
+		(pin passive line
+			(at 20.32 17.78 180)
+			(length 2.54)
+			(name "IO17 ENC2B")
+			(number "10"))
+		(pin passive line
+			(at 20.32 15.24 180)
+			(length 2.54)
+			(name "IO1")
+			(number "39"))
+		(pin passive line
+			(at 20.32 12.7 180)
+			(length 2.54)
+			(name "IO2")
+			(number "38"))
+		(pin passive line
+			(at 20.32 10.16 180)
+			(length 2.54)
+			(name "IO4 IO3")
+			(number "4"))
+		(pin passive line
+			(at 20.32 7.62 180)
+			(length 2.54)
+			(name "IO5 IO4")
+			(number "5"))
+		(pin passive line
+			(at 20.32 2.54 180)
+			(length 2.54)
+			(name "nc")
+			(number "11"))
+		(pin passive line
+			(at 20.32 0 180)
+			(length 2.54)
+			(name "nc")
+			(number "15"))
+		(pin passive line
+			(at 20.32 -2.54 180)
+			(length 2.54)
+			(name "nc")
+			(number "16"))
+		(pin passive line
+			(at 20.32 -5.08 180)
+			(length 2.54)
+			(name "nc")
+			(number "24"))
+		(pin passive line
+			(at 20.32 -7.62 180)
+			(length 2.54)
+			(name "nc")
+			(number "25"))
+		(pin passive line
+			(at 20.32 -10.16 180)
+			(length 2.54)
+			(name "nc")
+			(number "26"))
+		(pin passive line
+			(at 20.32 -12.7 180)
+			(length 2.54)
+			(name "nc")
+			(number "28"))
+		(pin passive line
+			(at 20.32 -15.24 180)
+			(length 2.54)
+			(name "nc")
+			(number "29"))
+		(pin passive line
+			(at 20.32 -17.78 180)
+			(length 2.54)
+			(name "nc")
+			(number "30"))
+		(pin passive line
+			(at 20.32 -20.32 180)
+			(length 2.54)
+			(name "nc")
+			(number "32"))
+		(pin passive line
+			(at 20.32 -22.86 180)
+			(length 2.54)
+			(name "nc")
+			(number "33"))
+		(pin passive line
+			(at 20.32 -25.4 180)
+			(length 2.54)
+			(name "nc")
+			(number "34"))
+		(pin passive line
+			(at 20.32 -27.94 180)
+			(length 2.54)
+			(name "nc")
+			(number "35"))
+		(pin passive line
+			(at 20.32 -30.48 180)
+			(length 2.54)
+			(name "nc")
+			(number "36"))
+		(pin passive line
+			(at 20.32 -33.02 180)
+			(length 2.54)
+			(name "nc")
+			(number "37"))
+		(pin passive line
+			(at 20.32 -35.56 180)
+			(length 2.54)
+			(name "nc")
+			(number "6"))
+		(pin passive line
+			(at 20.32 -38.1 180)
+			(length 2.54)
+			(name "nc")
+			(number "7"))))
+(symbol "USB-C-data"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "USB-C-data"
+		(at 0 -22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "USB-C-data_0_1"
+		(rectangle
+			(start -7.62 17.78)
+			(end 7.62 -20.32)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "USB-C-data_1_1"
+		(pin passive line
+			(at 10.16 15.24 180)
+			(length 2.54)
+			(name "VBUS")
+			(number "A4"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 15.24 180)
+			(length 2.54)
+			(name "VBUS")
+			(number "B9"))
+		(pin passive line
+			(at 10.16 12.7 180)
+			(length 2.54)
+			(name "VBUS ")
+			(number "A9"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 12.7 180)
+			(length 2.54)
+			(name "VBUS ")
+			(number "B4"))
+		(pin passive line
+			(at 10.16 7.62 180)
+			(length 2.54)
+			(name "CC1")
+			(number "A5"))
+		(pin passive line
+			(at 10.16 5.08 180)
+			(length 2.54)
+			(name "CC2")
+			(number "B5"))
+		(pin passive line
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "D+")
+			(number "A6"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 0 180)
+			(length 2.54)
+			(name "D+")
+			(number "B6"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "D-")
+			(number "A7"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "D-")
+			(number "B7"))
+		(pin passive line
+			(at 10.16 -7.62 180)
+			(length 2.54)
+			(name "GND")
+			(number "A1"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 -7.62 180)
+			(length 2.54)
+			(name "GND")
+			(number "B12"))
+		(pin passive line
+			(at 10.16 -10.16 180)
+			(length 2.54)
+			(name "GND ")
+			(number "A12"))
+		(pin passive line
+			(hide yes)
+			(at 10.16 -10.16 180)
+			(length 2.54)
+			(name "GND ")
+			(number "B1"))
+		(pin passive line
+			(at 10.16 -12.7 180)
+			(length 2.54)
+			(name "SHIELD")
+			(number "SH"))
+		(pin passive line
+			(at 10.16 -15.24 180)
+			(length 2.54)
+			(name "SBU1")
+			(number "A8"))
+		(pin passive line
+			(at 10.16 -17.78 180)
+			(length 2.54)
+			(name "SBU2")
+			(number "B8"))))
+(symbol "USBLC6-2SC6"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "USBLC6-2SC6"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "USBLC6-2SC6_0_1"
+		(rectangle
+			(start -10.16 5.08)
+			(end 10.16 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "USBLC6-2SC6_1_1"
+		(pin passive line
+			(at -12.7 2.54 0)
+			(length 2.54)
+			(name "IO1")
+			(number "1"))
+		(pin passive line
+			(at -12.7 0 0)
+			(length 2.54)
+			(name "GND")
+			(number "2"))
+		(pin passive line
+			(at -12.7 -2.54 0)
+			(length 2.54)
+			(name "IO2")
+			(number "3"))
+		(pin passive line
+			(at 12.7 2.54 180)
+			(length 2.54)
+			(name "IO1 ")
+			(number "6"))
+		(pin passive line
+			(at 12.7 0 180)
+			(length 2.54)
+			(name "VBUS")
+			(number "5"))
+		(pin passive line
+			(at 12.7 -2.54 180)
+			(length 2.54)
+			(name "IO2 ")
+			(number "4"))))
+(symbol "AP2112K-3.3"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "AP2112K-3.3"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "AP2112K-3.3_0_1"
+		(rectangle
+			(start -10.16 5.08)
+			(end 10.16 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "AP2112K-3.3_1_1"
+		(pin passive line
+			(at -12.7 2.54 0)
+			(length 2.54)
+			(name "VIN")
+			(number "1"))
+		(pin passive line
+			(at -12.7 0 0)
+			(length 2.54)
+			(name "EN")
+			(number "3"))
+		(pin passive line
+			(at -12.7 -2.54 0)
+			(length 2.54)
+			(name "GND")
+			(number "2"))
+		(pin passive line
+			(at 12.7 2.54 180)
+			(length 2.54)
+			(name "VOUT")
+			(number "5"))
+		(pin passive line
+			(at 12.7 -2.54 180)
+			(length 2.54)
+			(name "NC")
+			(number "4"))))
+(symbol "ITR9909"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "ITR9909"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "ITR9909_0_1"
+		(rectangle
+			(start -7.62 5.08)
+			(end 7.62 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "ITR9909_1_1"
+		(pin passive line
+			(at -10.16 2.54 0)
+			(length 2.54)
+			(name "A")
+			(number "2"))
+		(pin passive line
+			(at -10.16 -2.54 0)
+			(length 2.54)
+			(name "K")
+			(number "1"))
+		(pin passive line
+			(at 10.16 2.54 180)
+			(length 2.54)
+			(name "C")
+			(number "4"))
+		(pin passive line
+			(at 10.16 -2.54 180)
+			(length 2.54)
+			(name "E")
+			(number "3"))))
+(symbol "DRV8833"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "DRV8833"
+		(at 0 -17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "DRV8833_0_1"
+		(rectangle
+			(start -10.16 15.24)
+			(end 10.16 -15.24)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "DRV8833_1_1"
+		(pin passive line
+			(at -12.7 12.7 0)
+			(length 2.54)
+			(name "AIN1")
+			(number "16"))
+		(pin passive line
+			(at -12.7 10.16 0)
+			(length 2.54)
+			(name "AIN2")
+			(number "15"))
+		(pin passive line
+			(at -12.7 7.62 0)
+			(length 2.54)
+			(name "BIN1")
+			(number "9"))
+		(pin passive line
+			(at -12.7 5.08 0)
+			(length 2.54)
+			(name "BIN2")
+			(number "10"))
+		(pin passive line
+			(at -12.7 0 0)
+			(length 2.54)
+			(name "SLEEP")
+			(number "1"))
+		(pin passive line
+			(at -12.7 -2.54 0)
+			(length 2.54)
+			(name "FAULT")
+			(number "8"))
+		(pin passive line
+			(at -12.7 -7.62 0)
+			(length 2.54)
+			(name "GND")
+			(number "13"))
+		(pin passive line
+			(hide yes)
+			(at -12.7 -7.62 0)
+			(length 2.54)
+			(name "GND")
+			(number "17"))
+		(pin passive line
+			(at 12.7 12.7 180)
+			(length 2.54)
+			(name "AOUT1")
+			(number "2"))
+		(pin passive line
+			(at 12.7 10.16 180)
+			(length 2.54)
+			(name "AOUT2")
+			(number "4"))
+		(pin passive line
+			(at 12.7 7.62 180)
+			(length 2.54)
+			(name "BOUT1")
+			(number "7"))
+		(pin passive line
+			(at 12.7 5.08 180)
+			(length 2.54)
+			(name "BOUT2")
+			(number "5"))
+		(pin passive line
+			(at 12.7 0 180)
+			(length 2.54)
+			(name "VM")
+			(number "12"))
+		(pin passive line
+			(at 12.7 -2.54 180)
+			(length 2.54)
+			(name "VCP")
+			(number "11"))
+		(pin passive line
+			(at 12.7 -5.08 180)
+			(length 2.54)
+			(name "VINT")
+			(number "14"))
+		(pin passive line
+			(at 12.7 -10.16 180)
+			(length 2.54)
+			(name "AISEN")
+			(number "3"))
+		(pin passive line
+			(at 12.7 -12.7 180)
+			(length 2.54)
+			(name "BISEN")
+			(number "6"))))
+(symbol "PCA9685"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "PCA9685"
+		(at 0 -25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "PCA9685_0_1"
+		(rectangle
+			(start -10.16 20.32)
+			(end 10.16 -22.86)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "PCA9685_1_1"
+		(pin passive line
+			(at -12.7 17.78 0)
+			(length 2.54)
+			(name "SCL")
+			(number "26"))
+		(pin passive line
+			(at -12.7 15.24 0)
+			(length 2.54)
+			(name "SDA")
+			(number "27"))
+		(pin passive line
+			(at -12.7 10.16 0)
+			(length 2.54)
+			(name "OE")
+			(number "23"))
+		(pin passive line
+			(at -12.7 5.08 0)
+			(length 2.54)
+			(name "A0")
+			(number "1"))
+		(pin passive line
+			(at -12.7 2.54 0)
+			(length 2.54)
+			(name "A1")
+			(number "2"))
+		(pin passive line
+			(at -12.7 0 0)
+			(length 2.54)
+			(name "A2")
+			(number "3"))
+		(pin passive line
+			(at -12.7 -2.54 0)
+			(length 2.54)
+			(name "A3")
+			(number "4"))
+		(pin passive line
+			(at -12.7 -5.08 0)
+			(length 2.54)
+			(name "A4")
+			(number "5"))
+		(pin passive line
+			(at -12.7 -7.62 0)
+			(length 2.54)
+			(name "A5")
+			(number "24"))
+		(pin passive line
+			(at -12.7 -12.7 0)
+			(length 2.54)
+			(name "EXTCLK")
+			(number "25"))
+		(pin passive line
+			(at -12.7 -17.78 0)
+			(length 2.54)
+			(name "VDD")
+			(number "28"))
+		(pin passive line
+			(at -12.7 -20.32 0)
+			(length 2.54)
+			(name "VSS")
+			(number "14"))
+		(pin passive line
+			(at 12.7 17.78 180)
+			(length 2.54)
+			(name "LED0")
+			(number "6"))
+		(pin passive line
+			(at 12.7 15.24 180)
+			(length 2.54)
+			(name "LED1")
+			(number "7"))
+		(pin passive line
+			(at 12.7 12.7 180)
+			(length 2.54)
+			(name "LED2")
+			(number "8"))
+		(pin passive line
+			(at 12.7 10.16 180)
+			(length 2.54)
+			(name "LED3")
+			(number "9"))
+		(pin passive line
+			(at 12.7 7.62 180)
+			(length 2.54)
+			(name "LED4")
+			(number "10"))
+		(pin passive line
+			(at 12.7 5.08 180)
+			(length 2.54)
+			(name "LED5")
+			(number "11"))
+		(pin passive line
+			(at 12.7 2.54 180)
+			(length 2.54)
+			(name "LED6")
+			(number "12"))
+		(pin passive line
+			(at 12.7 0 180)
+			(length 2.54)
+			(name "LED7")
+			(number "13"))
+		(pin passive line
+			(at 12.7 -2.54 180)
+			(length 2.54)
+			(name "LED8")
+			(number "15"))
+		(pin passive line
+			(at 12.7 -5.08 180)
+			(length 2.54)
+			(name "LED9")
+			(number "16"))
+		(pin passive line
+			(at 12.7 -7.62 180)
+			(length 2.54)
+			(name "LED10")
+			(number "17"))
+		(pin passive line
+			(at 12.7 -10.16 180)
+			(length 2.54)
+			(name "LED11")
+			(number "18"))
+		(pin passive line
+			(at 12.7 -12.7 180)
+			(length 2.54)
+			(name "LED12")
+			(number "19"))
+		(pin passive line
+			(at 12.7 -15.24 180)
+			(length 2.54)
+			(name "LED13")
+			(number "20"))
+		(pin passive line
+			(at 12.7 -17.78 180)
+			(length 2.54)
+			(name "LED14")
+			(number "21"))
+		(pin passive line
+			(at 12.7 -20.32 180)
+			(length 2.54)
+			(name "LED15")
+			(number "22"))))
+(symbol "74AHCT1G125"
+	(pin_names
+		(offset 0.762))
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(property "Reference" "U"
+		(at 0 7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(property "Value" "74AHCT1G125"
+		(at 0 -7.62 0)
+		(effects
+			(font
+				(size 1.27 1.27))))
+	(symbol "74AHCT1G125_0_1"
+		(rectangle
+			(start -10.16 5.08)
+			(end 10.16 -5.08)
+			(stroke
+				(width 0.254)
+				(type default))
+			(fill
+				(type background))))
+	(symbol "74AHCT1G125_1_1"
+		(pin passive line
+			(at -12.7 2.54 0)
+			(length 2.54)
+			(name "A")
+			(number "2"))
+		(pin passive line
+			(at -12.7 0 0)
+			(length 2.54)
+			(name "OE")
+			(number "1"))
+		(pin passive line
+			(at -12.7 -2.54 0)
+			(length 2.54)
+			(name "GND")
+			(number "3"))
+		(pin passive line
+			(at 12.7 2.54 180)
+			(length 2.54)
+			(name "Y")
+			(number "4"))
+		(pin passive line
+			(at 12.7 -2.54 180)
+			(length 2.54)
+			(name "VCC")
+			(number "5"))))
+)

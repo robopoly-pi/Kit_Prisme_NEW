@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "filename": "light.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.127,
+        "min_track_width": 0.127,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25
+      },
+      "track_widths": [
+        0.0,
+        0.25,
+        0.5,
+        0.6,
+        1.0,
+        2.0,
+        4.0
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 2147483647
+      },
+      {
+        "name": "Battery_7A",
+        "clearance": 0.127,
+        "track_width": 4.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "priority": 0
+      },
+      {
+        "name": "5V_4A",
+        "clearance": 0.127,
+        "track_width": 2.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "priority": 1
+      },
+      {
+        "name": "Charge_2A",
+        "clearance": 0.2,
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "priority": 2
+      },
+      {
+        "name": "Motor_1A",
+        "clearance": 0.2,
+        "track_width": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 3
+      },
+      {
+        "name": "Logic_Power",
+        "clearance": 0.15,
+        "track_width": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 4
+      },
+      {
+        "name": "GND",
+        "clearance": 0.15,
+        "track_width": 0.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "priority": 5
+      }
+    ],
+    "meta": {
+      "version": 4
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "Battery_7A",
+        "pattern": "/VBAT"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "/B-"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "/CELL_P"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "/SW"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "Net-(F1-Pad2)"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "Net-(Q4-D*"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "Net-(BT1-*"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "Net-(J4-Pin_1)"
+      },
+      {
+        "netclass": "Battery_7A",
+        "pattern": "Net-(J4-Pin_2)"
+      },
+      {
+        "netclass": "5V_4A",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "5V_4A",
+        "pattern": "/5V_BOOST"
+      },
+      {
+        "netclass": "Charge_2A",
+        "pattern": "/VBUS"
+      },
+      {
+        "netclass": "Charge_2A",
+        "pattern": "/CHG_VCC"
+      },
+      {
+        "netclass": "Charge_2A",
+        "pattern": "Net-(D2-K)"
+      },
+      {
+        "netclass": "Charge_2A",
+        "pattern": "Net-(U1-CSP)"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M1P"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M1N"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M2P"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M2N"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M3P"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M3N"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M4P"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/M4N"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/LEDA"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/LEDB"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/U1_IS*"
+      },
+      {
+        "netclass": "Motor_1A",
+        "pattern": "/U2_IS*"
+      },
+      {
+        "netclass": "Logic_Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Logic_Power",
+        "pattern": "/USB_3V3"
+      },
+      {
+        "netclass": "Logic_Power",
+        "pattern": "Net-(U4-L*"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      }
+    ]
+  }
+}

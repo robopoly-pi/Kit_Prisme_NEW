@@ -1,5 +1,0 @@
-(sym_lib_table
-  (version 7)
-  (lib (name "kitprisme")(type "KiCad")(uri "${KIPRJMOD}/symbol/kitprisme.kicad_sym")(options "")(descr ""))
-  (lib (name "QWIIC")(type "KiCad")(uri "${KIPRJMOD}/symbol/SparkFun-Qwiic.kicad_sym")(options "")(descr ""))
-)
