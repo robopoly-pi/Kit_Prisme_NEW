@@ -25,7 +25,7 @@
 	(fp_line (start -3.65 -3.40) (end 3.65 -3.40) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.65 -3.40) (end 3.65 3.40) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.65 3.40) (end -3.65 3.40) (layer F.CrtYd) (width 0.05))
-	(model "lib/sthymuli_jlc.3dshapes/IND-SMD_L7.3-W6.8-H3.0.wrl"
+	(model "${KIPRJMOD}/../lib/kit.3dshapes/IND-SMD_L7.3-W6.8-H3.0.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

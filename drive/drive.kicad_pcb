@@ -1249,7 +1249,7 @@
 			(uuid "60e83f57-100d-408e-b805-dff319d1b78e")
 		)
 		(embedded_fonts no)
-		(model "lib/sthymuli_jlc.3dshapes/BAT-TH_BH-18650-A1AJ006.wrl"
+		(model "${KIPRJMOD}/../lib/kit.3dshapes/BAT-TH_BH-18650-A1AJ006.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

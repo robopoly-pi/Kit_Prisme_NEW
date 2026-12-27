@@ -5227,7 +5227,7 @@
 			(uuid "f4a80ed2-571f-48a0-8f82-70df506f8fe7")
 		)
 		(embedded_fonts no)
-		(model "lib/sthymuli_jlc.3dshapes/VSON-10_L3.0-W2.0-P0.50-TL.wrl"
+		(model "${KIPRJMOD}/../lib/kit.3dshapes/VSON-10_L3.0-W2.0-P0.50-TL.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5782,7 +5782,7 @@
 			(uuid "c5682579-9313-4623-b89c-03d58a260a8f")
 		)
 		(embedded_fonts no)
-		(model "lib/sthymuli_jlc.3dshapes/IND-SMD_L11.5-W10.0-H4.0.wrl"
+		(model "${KIPRJMOD}/../lib/kit.3dshapes/IND-SMD_L11.5-W10.0-H4.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7218,7 +7218,7 @@
 			(uuid "70003361-c33f-4e11-b7a1-dfd8110f8139")
 		)
 		(embedded_fonts no)
-		(model "/home/nemo/Downloads/Sthymuli-motherboard/lib/sthymuli_jlc.3dshapes/IND-SMD_L4.4-W4.2-H1.2_PSPMAA0412.wrl"
+		(model "${KIPRJMOD}/../lib/kit.3dshapes/IND-SMD_L4.4-W4.2-H1.2_PSPMAA0412.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7638,7 +7638,7 @@
 			(uuid "affdd148-ee92-4686-8023-21f875f6b831")
 		)
 		(embedded_fonts no)
-		(model "lib/sthymuli_jlc.3dshapes/VQFN-20_L4.5-W3.5-H1.0-P0.50.wrl"
+		(model "${KIPRJMOD}/../lib/kit.3dshapes/VQFN-20_L4.5-W3.5-H1.0-P0.50.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18800,7 +18800,7 @@
 			(uuid "596ee456-d560-42b9-96dd-6087e88a5681")
 		)
 		(embedded_fonts no)
-		(model "lib/sthymuli_jlc.3dshapes/IND-SMD_L7.3-W6.8-H3.0.wrl"
+		(model "${KIPRJMOD}/../lib/kit.3dshapes/IND-SMD_L7.3-W6.8-H3.0.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

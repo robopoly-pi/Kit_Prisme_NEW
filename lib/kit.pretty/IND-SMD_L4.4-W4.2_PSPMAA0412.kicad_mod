@@ -23,7 +23,7 @@
 	(fp_line (start -2.20 -2.05) (end 2.20 -2.05) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.20 -2.05) (end 2.20 2.05) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.20 2.05) (end -2.20 2.05) (layer F.CrtYd) (width 0.05))
-	(model "/home/nemo/Downloads/Sthymuli-motherboard/lib/sthymuli_jlc.3dshapes/IND-SMD_L4.4-W4.2-H1.2_PSPMAA0412.wrl"
+	(model "${KIPRJMOD}/../lib/kit.3dshapes/IND-SMD_L4.4-W4.2-H1.2_PSPMAA0412.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

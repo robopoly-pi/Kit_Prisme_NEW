@@ -35,13 +35,13 @@ jobs:
         run: |
           sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
           sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends kicad xvfb
+          sudo apt-get install --yes --no-install-recommends kicad kicad-packages3d xvfb
           kicad-cli version
           python3 -c "import pcbnew; print('pcbnew', pcbnew.Version())"
 
       - name: Export PDFs, STEP, 3D renders and JLC fabrication files
         # xvfb gives the 3D renderer a display on the headless runner
-        run: xvfb-run -a scripts/export.sh
+        run: xvfb-run -a bash scripts/export.sh
 
       - name: Upload exports
         uses: actions/upload-artifact@v4
