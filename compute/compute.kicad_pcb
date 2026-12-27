@@ -681,7 +681,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "b3e6c610-5c89-4a8c-bf4d-aacf05a90a3b")
 		)
 		(pad "6" smd roundrect
@@ -3919,7 +3919,7 @@
 			(size 0.9 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "e5bab00f-c819-4c04-9119-d07a563b32ea")
 		)
 		(pad "2" smd roundrect
@@ -5157,7 +5157,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "b0489c1e-e622-4466-865c-8f6096c99288")
 		)
 		(pad "2" smd roundrect
@@ -5173,7 +5173,7 @@
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "81d782c6-9066-4274-9a20-3b71461f24e0")
 		)
 		(pad "4" smd roundrect
@@ -6818,7 +6818,7 @@
 			(size 0.6 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "d0e563a7-20ea-4eb4-8489-74ea1d011748")
 		)
 		(pad "A5" smd roundrect
@@ -6858,7 +6858,7 @@
 			(size 0.6 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "22539d01-4f34-480b-9a7a-0072b4906c6d")
 		)
 		(pad "A12" smd roundrect
@@ -6882,7 +6882,7 @@
 			(size 0.6 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "7d658fa5-fd02-4115-9373-194e061e5aaa")
 		)
 		(pad "B5" smd roundrect
@@ -6922,7 +6922,7 @@
 			(size 0.6 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/VBUS")
+			(net "VBUS")
 			(uuid "d856cba3-a0d1-4afc-b7b1-8fe0911d6efa")
 		)
 		(pad "B12" smd roundrect
